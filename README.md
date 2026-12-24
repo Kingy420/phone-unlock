@@ -1,4 +1,4 @@
-# Phone Unlock (Scrolling Home Screen + Room for All Your App Mods)
+# Kingys Phone Unlock [1000+ App Limit, Just Scroll!]
 
 **[⬇️ Download PhoneUnlock-v1.0.0.zip](https://github.com/Kingy420/phone-unlock/releases/latest)** · Version 1.0.0 · [YouTube](https://www.youtube.com/@officialkingyy)
 
@@ -8,8 +8,6 @@ YOUR PHONE, BUT IT SCROLLS. ROOM FOR ALL THE APP MODS YOU INSTALL.
 
 **Phone Unlock: no more fighting for a spot.**
 The home screen only has room for a handful of app mods, and it doesn't scroll. Install a few and the rest never show up. This mod makes the whole home screen scroll and gives every app its place.
-
-⚠️ This mod is designed to work on a NON-OFFICIAL PC port. It may be unstable or not work properly.
 
 ## Features
 
@@ -23,7 +21,6 @@ It adds no apps by itself: it makes room for the ones you install.
 
 ## Requirements
 
-- The PC port, game version 1.0.2.1.
 - A loader with ASI plugins and ViceHook, e.g. VODKA. VISE is not needed.
 
 ## Installation
@@ -40,7 +37,7 @@ Copying only the .asi is not enough: the scrolling is a small change to one of t
 ## Good to know
 
 - With several hundred apps some may be missing the first time. Open the phone once, then restart the game.
-- Pictures far down a very long list can take a moment to load.
+- Pictures far down a very long list can take a moment to load. (500+)
 
 **Uninstall:** close the game and run `uninstall.bat`.
 
